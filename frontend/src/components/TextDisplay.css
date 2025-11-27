@@ -1,0 +1,273 @@
+.text-display-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Arabic Text Section */
+.arabic-text-section {
+  background: #f7fafc;
+  padding: 30px;
+  border-radius: 15px;
+  border: 2px solid #e2e8f0;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.section-header h3 {
+  color: #2d3748;
+  font-size: 1.4em;
+}
+
+.hint {
+  color: #718096;
+  font-size: 0.9em;
+  font-style: italic;
+}
+
+.arabic-text {
+  font-size: 2em;
+  line-height: 2.5;
+  font-family: 'Traditional Arabic', 'Scheherazade', 'Amiri', serif;
+  color: #1a202c;
+  text-align: right;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+}
+
+/* Arabic Word with I'rab */
+.arabic-word {
+  display: inline-block;
+  position: relative;
+  cursor: pointer;
+  padding: 5px 8px;
+  margin: 0 2px;
+  border-radius: 5px;
+  transition: all 0.2s;
+}
+
+.arabic-word:hover {
+  background: #e6fffa;
+}
+
+/* I'rab Tooltip */
+.irab-tooltip {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 10px;
+  background: white;
+  border: 2px solid #667eea;
+  border-radius: 12px;
+  padding: 20px;
+  min-width: 350px;
+  max-width: 500px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  z-index: 100;
+  text-align: right;
+  font-size: 0.5em;
+  line-height: 1.6;
+}
+
+.tooltip-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.word-number {
+  background: #667eea;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.9em;
+  font-weight: bold;
+}
+
+.word-type {
+  background: #48bb78;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.9em;
+  font-weight: bold;
+}
+
+.tooltip-section {
+  margin-bottom: 12px;
+  padding: 10px;
+  background: #f7fafc;
+  border-radius: 8px;
+}
+
+.tooltip-section strong {
+  color: #2d3748;
+  display: block;
+  margin-bottom: 5px;
+  font-size: 1em;
+}
+
+.tooltip-section p {
+  color: #4a5568;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.tooltip-section.english {
+  text-align: left;
+  direction: ltr;
+}
+
+.case-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 15px;
+  font-weight: bold;
+  font-size: 0.9em;
+}
+
+.case-badge.رفع {
+  background: #c6f6d5;
+  color: #22543d;
+}
+
+.case-badge.نصب {
+  background: #fed7d7;
+  color: #742a2a;
+}
+
+.case-badge.جر {
+  background: #bee3f8;
+  color: #2c5282;
+}
+
+.case-badge.جزم {
+  background: #fefcbf;
+  color: #744210;
+}
+
+.case-badge.مبني {
+  background: #e9d8fd;
+  color: #44337a;
+}
+
+.reason-text {
+  font-size: 0.95em;
+  line-height: 1.7;
+}
+
+.root {
+  background: #fbd38d;
+  padding: 4px 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  color: #744210;
+}
+
+/* Translation Section */
+.translation-section {
+  background: #edf2f7;
+  padding: 25px;
+  border-radius: 15px;
+  border-left: 5px solid #667eea;
+}
+
+.translation-section h3 {
+  color: #2d3748;
+  margin-bottom: 15px;
+  font-size: 1.3em;
+}
+
+.translation-text {
+  font-size: 1.1em;
+  line-height: 1.8;
+  color: #4a5568;
+}
+
+/* Word Breakdown Table */
+.word-breakdown-section {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  border: 2px solid #e2e8f0;
+}
+
+.word-breakdown-section h3 {
+  color: #2d3748;
+  margin-bottom: 20px;
+  font-size: 1.3em;
+}
+
+.breakdown-table-container {
+  overflow-x: auto;
+}
+
+.breakdown-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95em;
+}
+
+.breakdown-table th {
+  background: #667eea;
+  color: white;
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.breakdown-table td {
+  padding: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.breakdown-table tr:hover {
+  background: #f7fafc;
+}
+
+.breakdown-table .arabic-cell {
+  font-family: 'Traditional Arabic', 'Scheherazade', serif;
+  font-size: 1.2em;
+  text-align: right;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .arabic-text {
+    font-size: 1.5em;
+    line-height: 2;
+    padding: 15px;
+  }
+
+  .irab-tooltip {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    right: auto;
+    transform: translate(-50%, -50%);
+    min-width: 90vw;
+    max-width: 90vw;
+    max-height: 80vh;
+    overflow-y: auto;
+  }
+
+  .breakdown-table {
+    font-size: 0.85em;
+  }
+
+  .breakdown-table th,
+  .breakdown-table td {
+    padding: 8px;
+  }
+}

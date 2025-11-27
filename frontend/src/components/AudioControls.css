@@ -1,0 +1,114 @@
+.audio-controls-container {
+  background: #f7fafc;
+  padding: 25px;
+  border-radius: 15px;
+  border: 2px solid #e2e8f0;
+}
+
+.audio-controls-container h3 {
+  color: #2d3748;
+  margin-bottom: 20px;
+  font-size: 1.3em;
+}
+
+/* Audio Error */
+.audio-error {
+  background: #fed7d7;
+  border: 2px solid #fc8181;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.audio-error p {
+  color: #c53030;
+  margin-bottom: 5px;
+}
+
+.error-note {
+  font-size: 0.85em;
+  color: #e53e3e;
+  font-style: italic;
+}
+
+/* Audio Buttons */
+.audio-buttons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.audio-btn {
+  flex: 1;
+  min-width: 150px;
+  padding: 15px 25px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.play-btn {
+  background: #48bb78;
+  color: white;
+}
+
+.play-btn:hover:not(:disabled) {
+  background: #38a169;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(72, 187, 120, 0.4);
+}
+
+.play-btn:disabled {
+  background: #cbd5e0;
+  cursor: not-allowed;
+}
+
+.download-btn {
+  background: #667eea;
+  color: white;
+}
+
+.download-btn:hover {
+  background: #5568d3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+/* Audio Info */
+.audio-info {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  border-left: 4px solid #48bb78;
+}
+
+.audio-info p {
+  color: #4a5568;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.info-note {
+  font-size: 0.85em;
+  color: #718096;
+  font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .audio-buttons {
+    flex-direction: column;
+  }
+
+  .audio-btn {
+    width: 100%;
+  }
+}

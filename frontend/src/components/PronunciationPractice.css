@@ -1,0 +1,366 @@
+.pronunciation-practice-container {
+  background: #f7fafc;
+  padding: 25px;
+  border-radius: 15px;
+  border: 2px solid #e2e8f0;
+}
+
+.pronunciation-practice-container h3 {
+  color: #2d3748;
+  margin-bottom: 20px;
+  font-size: 1.3em;
+}
+
+/* Reference Text */
+.reference-text {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  border-left: 4px solid #667eea;
+}
+
+.reference-text h4 {
+  color: #4a5568;
+  margin-bottom: 15px;
+  font-size: 1em;
+}
+
+.arabic-reference {
+  font-size: 1.8em;
+  line-height: 2;
+  font-family: 'Traditional Arabic', 'Scheherazade', serif;
+  color: #1a202c;
+  text-align: right;
+}
+
+/* Recording Controls */
+.recording-controls {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.record-btn {
+  padding: 18px 40px;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.2em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.record-btn.start {
+  background: #ed8936;
+  color: white;
+}
+
+.record-btn.start:hover {
+  background: #dd6b20;
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(237, 137, 54, 0.4);
+}
+
+.record-btn.stop {
+  background: #f56565;
+  color: white;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(245, 101, 101, 0.7);
+  }
+  50% {
+    box-shadow: 0 0 0 20px rgba(245, 101, 101, 0);
+  }
+}
+
+.recording-active {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.recording-indicator {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: 2px solid #f56565;
+}
+
+.recording-dot {
+  width: 12px;
+  height: 12px;
+  background: #f56565;
+  border-radius: 50%;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.recording-time {
+  font-family: 'Courier New', monospace;
+  font-size: 1.1em;
+  font-weight: bold;
+  color: #f56565;
+}
+
+/* Practice Error */
+.practice-error {
+  background: #fed7d7;
+  border: 2px solid #fc8181;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.practice-error p {
+  color: #c53030;
+  margin-bottom: 5px;
+}
+
+/* Assessment Results */
+.assessment-results {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  margin-top: 25px;
+}
+
+.assessment-results h4 {
+  color: #2d3748;
+  margin-bottom: 20px;
+  font-size: 1.3em;
+}
+
+/* Overall Scores */
+.overall-scores {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.score-card {
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.score-card:hover {
+  transform: translateY(-5px);
+}
+
+.score-card.excellent {
+  background: #c6f6d5;
+  border: 3px solid #48bb78;
+}
+
+.score-card.good {
+  background: #bee3f8;
+  border: 3px solid #4299e1;
+}
+
+.score-card.fair {
+  background: #feebc8;
+  border: 3px solid #ed8936;
+}
+
+.score-card.needs-improvement {
+  background: #fed7d7;
+  border: 3px solid #fc8181;
+}
+
+.score-label {
+  font-size: 0.9em;
+  color: #4a5568;
+  font-weight: 600;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.score-value {
+  font-size: 2.5em;
+  font-weight: bold;
+  color: #2d3748;
+}
+
+/* Word Feedback */
+.word-feedback {
+  margin-bottom: 25px;
+}
+
+.word-feedback h5 {
+  color: #2d3748;
+  margin-bottom: 15px;
+  font-size: 1.1em;
+}
+
+.words-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 10px;
+}
+
+.word-item {
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.word-item:hover {
+  transform: scale(1.05);
+}
+
+.word-item.excellent {
+  background: #c6f6d5;
+  border: 2px solid #48bb78;
+}
+
+.word-item.good {
+  background: #bee3f8;
+  border: 2px solid #4299e1;
+}
+
+.word-item.fair {
+  background: #feebc8;
+  border: 2px solid #ed8936;
+}
+
+.word-item.needs-improvement {
+  background: #fed7d7;
+  border: 2px solid #fc8181;
+}
+
+.word-arabic {
+  font-size: 1.2em;
+  font-family: 'Traditional Arabic', 'Scheherazade', serif;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.word-score {
+  font-size: 0.9em;
+  color: #4a5568;
+  font-weight: 600;
+}
+
+.word-error {
+  font-size: 0.75em;
+  color: #c53030;
+  margin-top: 3px;
+  font-style: italic;
+}
+
+/* Feedback Message */
+.feedback-message {
+  background: #e6fffa;
+  border-left: 4px solid #38b2ac;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.feedback-message h5 {
+  color: #2c7a7b;
+  margin-bottom: 10px;
+  font-size: 1.1em;
+}
+
+.feedback-message p {
+  color: #234e52;
+  line-height: 1.6;
+}
+
+/* System Message */
+.system-message {
+  background: #fefcbf;
+  border: 1px solid #f6e05e;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.system-message p {
+  color: #744210;
+  font-size: 0.9em;
+  font-style: italic;
+}
+
+/* Try Again Button */
+.try-again-btn {
+  width: 100%;
+  padding: 15px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.try-again-btn:hover {
+  background: #5568d3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+/* Practice Instructions */
+.practice-instructions {
+  background: #edf2f7;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 25px;
+}
+
+.practice-instructions h5 {
+  color: #2d3748;
+  margin-bottom: 12px;
+  font-size: 1.1em;
+}
+
+.practice-instructions ul {
+  list-style-position: inside;
+  color: #4a5568;
+  line-height: 1.8;
+}
+
+.practice-instructions li {
+  margin-bottom: 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .arabic-reference {
+    font-size: 1.4em;
+  }
+
+  .overall-scores {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .words-grid {
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  }
+
+  .record-btn {
+    padding: 15px 30px;
+    font-size: 1em;
+  }
+}

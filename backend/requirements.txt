@@ -1,0 +1,15 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+python-multipart==0.0.6
+anthropic==0.34.0
+pydantic==2.5.0
+python-dotenv==1.0.0
+
+# Optional: Uncomment when ready to use real audio services
+# azure-cognitiveservices-speech==1.38.0
+# google-cloud-texttospeech==2.16.3
+# google-cloud-speech==2.24.0
+
+# For advanced Arabic NLP (optional)
+# camel-tools==1.5.2
+# mishkal==0.4
